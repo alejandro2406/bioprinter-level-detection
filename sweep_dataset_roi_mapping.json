@@ -1,0 +1,44 @@
+{
+  "platform_test": [
+    900,
+    819,
+    1606,
+    1055
+  ],
+  "platform_test_blue": [
+    912,
+    827,
+    1586,
+    1063
+  ],
+  "platform_test_blue_light": [
+    884,
+    851,
+    1624,
+    1007
+  ],
+  "platform_test_blue_resin": [
+    1096,
+    886,
+    1624,
+    1016
+  ],
+  "platform_test_light": [
+    896,
+    855,
+    1604,
+    1021
+  ],
+  "platform_test_red_resin": [
+    1070,
+    868,
+    1628,
+    1016
+  ],
+  "platform_test_yellow_resin": [
+    1100,
+    859,
+    1658,
+    1055
+  ]
+}
