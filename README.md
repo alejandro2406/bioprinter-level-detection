@@ -23,6 +23,11 @@ At this stage, the project is primarily notebook-driven and includes:
 - `train_test_split_stratified.py` — Stratified split generation script.
 - Labeling and preprocessing notebooks (e.g., ROI clipping, liquid labeling, sweep processing).
 - Supporting artifacts such as model YAML files and dataset mapping metadata.
+- checkpoints — Trained weights for the Tiny U-Net model.
+- logs — Training logs for the Tiny U-Net model. Can be visulized with `tensorboard --logdir='[path]'`
+- Modelos por video [sweep] — Per-video models used for platform detection with classical (Bayesian) segmentation model.
+  This approach requires training on one manually labelled image for each combination of platform/liquid color, this is
+  performed in train_bayes_model.ipynb.
 
 
 ## Reproducibility Notes
